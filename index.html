@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ElectroSantiago — Santiago de Cuba</title>
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+    <div class="franja-admin">
+      <div class="franja-contenido">
+        <div id="zona-login">
+          <span class="franja-titulo">Administrar</span>
+          <form id="form-login" class="franja-login">
+            <input
+              type="password"
+              id="campo-contrasena"
+              placeholder="Contraseña"
+              autocomplete="off"
+            />
+            <button type="submit" class="boton boton-chico">Entrar</button>
+          </form>
+        </div>
+        <div id="zona-sesion" hidden>
+          <span class="franja-titulo">Administración abierta</span>
+          <div class="franja-acciones">
+            <button id="boton-copia" type="button" class="boton boton-chico boton-suave">
+              Descargar copia
+            </button>
+            <label class="boton boton-chico boton-suave">
+              Restaurar copia
+              <input
+                type="file"
+                id="entrada-copia"
+                accept="application/json,.json"
+                hidden
+              />
+            </label>
+            <button id="boton-salir" type="button" class="boton boton-chico boton-suave">
+              Salir
+            </button>
+          </div>
+        </div>
+      </div>
+      <p id="aviso-login" class="aviso-login" hidden></p>
+    </div>
+
+    <header class="cabecera">
+      <h1>ElectroSantiago</h1>
+      <p class="subtitulo">Los mejores precios de productos en Santiago de Cuba</p>
+    </header>
+
+    <main>
+      <!-- Zona de administración -->
+      <section id="zona-formulario" class="tarjeta formulario" hidden>
+        <h2 id="titulo-formulario">Añadir producto</h2>
+        <form id="form-producto">
+          <label>
+            Nombre
+            <input type="text" id="campo-nombre" required maxlength="80" />
+          </label>
+          <label>
+            Precio <span class="opcional">(déjalo vacío si no tiene)</span>
+            <input type="text" id="campo-precio" maxlength="40" placeholder="Precio a consultar" />
+          </label>
+          <label>
+            Apartado
+            <select id="campo-apartado"></select>
+          </label>
+          <label>
+            Descripción
+            <textarea id="campo-descripcion" rows="4" maxlength="1000"></textarea>
+          </label>
+          <label>
+            Foto
+            <input type="file" id="campo-foto" accept="image/*" />
+          </label>
+          <div id="vista-previa" class="vista-previa" hidden>
+            <img id="imagen-previa" alt="Foto del producto" />
+          </div>
+          <div class="acciones-formulario">
+            <button type="submit" class="boton boton-primario" id="boton-guardar">
+              Guardar producto
+            </button>
+            <button type="button" class="boton boton-suave" id="boton-cancelar">
+              Cancelar
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <section id="zona-apartados-form" class="tarjeta formulario" hidden>
+        <h2 id="titulo-apartados-form">Nuevo apartado</h2>
+        <form id="form-apartado">
+          <label>
+            Nombre
+            <input type="text" id="campo-apartado-nombre" required maxlength="60" />
+          </label>
+          <label>
+            Foto de portada
+            <input type="file" id="campo-apartado-foto" accept="image/*" />
+          </label>
+          <div id="vista-previa-apartado" class="vista-previa" hidden>
+            <img id="imagen-previa-apartado" alt="Foto de portada del apartado" />
+          </div>
+          <div class="acciones-formulario">
+            <button type="submit" class="boton boton-primario" id="boton-guardar-apartado">
+              Guardar apartado
+            </button>
+            <button type="button" class="boton boton-suave" id="boton-cancelar-apartado">
+              Cancelar
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Portada: lista de apartados -->
+      <section id="vista-portada">
+        <section id="lista-apartados" class="rejilla-apartados"></section>
+        <p id="aviso-sin-apartados" class="aviso-vacio" hidden>
+          Todavía no hay apartados publicados.
+        </p>
+      </section>
+
+      <!-- Vista de un apartado: sus productos -->
+      <section id="vista-apartado" hidden>
+        <button type="button" id="boton-volver" class="boton boton-suave boton-mini">
+          Volver
+        </button>
+        <h2 id="titulo-apartado" class="titulo-apartado"></h2>
+        <section id="lista-productos" class="lista"></section>
+        <p id="aviso-vacio" class="aviso-vacio" hidden>
+          Todavía no hay productos en este apartado.
+        </p>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <p>ElectroSantiago — Santiago de Cuba</p>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
