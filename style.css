@@ -23,61 +23,6 @@ body {
   min-width: 320px;
 }
 
-/* ---------- Franja de administración ---------- */
-
-.franja-admin {
-  background-color: var(--tinta);
-  color: #f5f0e6;
-  padding: 10px 16px 14px;
-}
-
-.franja-contenido {
-  max-width: 680px;
-  margin: 0 auto;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-.franja-titulo {
-  font-size: 0.95rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.franja-login {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-}
-
-.franja-login input,
-.formulario select {
-  padding: 10px 12px;
-  font-size: 1rem;
-  border: none;
-  border-radius: 8px;
-  width: 160px;
-  background: #fffdf7;
-  color: var(--tinta);
-  font-family: inherit;
-}
-
-.franja-acciones {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.aviso-login {
-  max-width: 680px;
-  margin: 8px auto 0;
-  color: #ffd7d2;
-  font-size: 0.95rem;
-}
-
 /* ---------- Cabecera ---------- */
 
 .cabecera {
@@ -229,25 +174,10 @@ main {
   background-color: #e9dfc9;
 }
 
-.boton-peligro {
-  background-color: #fbe9e7;
-  border-color: #e5b6b0;
-  color: var(--rojo-oscuro);
-}
-
-.boton-peligro:hover {
-  background-color: #f6d9d5;
-}
-
 .boton-mini {
   min-height: 44px;
   padding: 8px 14px;
   font-size: 0.95rem;
-}
-
-.boton-desactivado {
-  opacity: 0.6;
-  cursor: not-allowed;
 }
 
 .botones-ficha {
@@ -258,79 +188,6 @@ main {
 }
 
 .botones-ficha .boton-primario {
-  flex: 1 1 auto;
-}
-
-/* ---------- Formulario de administración ---------- */
-
-.formulario {
-  margin-top: 12px;
-}
-
-.tarjeta {
-  background-color: var(--tarjeta);
-  border: 1px solid var(--borde);
-  border-radius: 14px;
-  padding: 18px 16px;
-}
-
-.formulario h2 {
-  margin: 0 0 12px;
-  font-size: 1.3rem;
-  color: var(--rojo);
-}
-
-.formulario label {
-  display: block;
-  margin-bottom: 14px;
-  font-size: 1.05rem;
-  font-weight: bold;
-}
-
-.opcional {
-  font-weight: normal;
-  color: var(--tinta-suave);
-  font-size: 0.9rem;
-}
-
-.formulario input,
-.formulario textarea,
-.formulario select {
-  display: block;
-  width: 100%;
-  margin-top: 6px;
-  padding: 12px;
-  font-size: 1.05rem;
-  font-family: inherit;
-  border: 1px solid var(--borde);
-  border-radius: 8px;
-  background: #fffdf7;
-  color: var(--tinta);
-}
-
-.formulario textarea {
-  resize: vertical;
-}
-
-.vista-previa {
-  margin-bottom: 14px;
-}
-
-.vista-previa img {
-  display: block;
-  max-width: 100%;
-  max-height: 220px;
-  border-radius: 10px;
-  border: 1px solid var(--borde);
-}
-
-.acciones-formulario {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.acciones-formulario .boton-primario {
   flex: 1 1 auto;
 }
 
@@ -387,13 +244,6 @@ main {
   margin: 4px 0 0;
   font-size: 1rem;
   color: var(--tinta-suave);
-}
-
-.acciones-apartado {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding: 0 16px 14px;
 }
 
 /* ---------- Vista de un apartado ---------- */
