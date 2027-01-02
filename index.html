@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ElectroSantiago — Santiago de Cuba</title>
+    <link rel="stylesheet" href="./style.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+    <header class="cabecera">
+      <h1>ElectroSantiago</h1>
+      <p class="subtitulo">Los mejores precios de productos en Santiago de Cuba</p>
+    </header>
+
+    <main>
+      <!-- Portada: lista de apartados -->
+      <section id="vista-portada">
+        <section id="lista-apartados" class="rejilla-apartados"></section>
+        <p id="aviso-sin-apartados" class="aviso-vacio" hidden>
+          Todavía no hay apartados publicados.
+        </p>
+      </section>
+
+      <!-- Vista de un apartado: sus productos -->
+      <section id="vista-apartado" hidden>
+        <button type="button" id="boton-volver" class="boton boton-suave boton-mini">
+          Volver
+        </button>
+        <h2 id="titulo-apartado" class="titulo-apartado"></h2>
+        <section id="lista-productos" class="lista"></section>
+        <p id="aviso-vacio" class="aviso-vacio" hidden>
+          Todavía no hay productos en este apartado.
+        </p>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <p>ElectroSantiago — Santiago de Cuba</p>
+    </footer>
+
+    <script src="./catalogo.js?v=8"></script>
+    <script src="./main.js?v=8"></script>
+  </body>
+</html>
